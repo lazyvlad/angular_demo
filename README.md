@@ -1,3 +1,8 @@
+> **This sample is archived.** The current Angular sample for the barKoder Web SDK is
+> [barKoderSDK/angular-wasm-demo](https://github.com/barKoderSDK/angular-wasm-demo) (Angular 21, Web SDK 1.7.6),
+> running live on [barkoder.com/angular-wasm-demo](https://barkoder.com/angular-wasm-demo). This one (Angular 16,
+> Web SDK 1.3.9) stays here read-only.
+
 # barKoder Angular Demo Bootstrap
 
 A modern, responsive barcode scanning application built with Angular and the barKoder WebAssembly SDK. This demo showcases real-time barcode scanning capabilities with camera management, resolution selection, and comprehensive error handling.
